@@ -7,7 +7,7 @@
 --
 --  Premium players put their key on the line above it:  script_key = "KEY"
 --  ("auto") still works for anyone running the old line. Pass a name instead to force one:
---  ("mafia"), ("cold war"), ("fut"), ("last stop"), ("asylum life").
+--  ("mafia"), ("fut"), ("last stop"), ("asylum life").
 --  A name GAMES does not have is fetched as a repo file of that name, so a script still in
 --  development loads by file name without this file naming it. Shipping one is its GAMES line:
 --  that line is the switch that makes it load by itself for everyone standing in that game.
@@ -24,13 +24,12 @@ local LUARMOR = "https://api.luarmor.net/files/v4/loaders/%s.lua"
 -- running the same build, which is why FUT is the one script with no GAME_IDS guard of its own.
 -- Script is the Luarmor script id, the hex line under each script's name on the dashboard.
 local GAMES = {
-    { Name = "Cold War",    Script = "84b81eeadcd6ad8ababbf2bbc62e8f4e", Ids = { 4750561026 } },
     { Name = "FUT",         Script = "6c5072e19a2de9d7a797cab2af7aeb5b", Ids = { 9517627739, 10629189132 } },
     { Name = "MAFIA",       Script = "26280e1be424b3b4e94f9db1641705f6", Ids = { 7497471789 } },
     { Name = "Last Stop",   Script = "166746cd428fe86fb1ea18a7d2eb2419", Ids = { 10759337137 } },
     { Name = "Asylum Life", Script = "dc9226fec2420baccff4fbbe794517e1", Ids = { 6749060816 } },
-    { Name = "Dungeon Hunters", Script = "3493eecb512a0aeab19b01c86e41c7b3", Ids = { 8937254139 } },
     { Name = "Practical Basketball", Script = "b303d6232ef4ec984d39ad3ceec90a18", Ids = { 7529591378 } },
+    { Name = "Real Futbol X", Script = "7e892c69ae3e262a0b83edc9fd475197", Ids = { 10616657546 } },
 }
 
 -- Two transports, same reasoning as the library's own HTTP layer: game:HttpGet is
